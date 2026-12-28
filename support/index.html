@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>技术支持 / Support — 谱加Pro / ScorePro (Android)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7fa;
+      --surface: #ffffff;
+      --text: #1a1d24;
+      --muted: #596070;
+      --border: #e3e7ef;
+      --accent: #2f5bff;
+      --accent-soft: #eef2ff;
+      --warn-bg: #fff8e6;
+      --warn-border: #f2cf7c;
+      --warn-text: #6b4c00;
+      --code-bg: #f0f2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111318;
+        --surface: #191d25;
+        --text: #eceff4;
+        --muted: #a6b0c3;
+        --border: #2a3140;
+        --accent: #7ea0ff;
+        --accent-soft: #1f2a44;
+        --warn-bg: #2b2312;
+        --warn-border: #7a5f22;
+        --warn-text: #f5d88f;
+        --code-bg: #232936;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    header, section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: 1.55rem; line-height: 1.3; }
+    h2 { margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); font-size: 1.32rem; }
+    h3 { margin: 20px 0 6px; font-size: 1.05rem; }
+    .meta { margin: 6px 0 0; color: var(--muted); font-size: 0.92rem; }
+    nav.jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    nav.jump a {
+      text-decoration: none;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    nav.jump a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .callout {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>谱加Pro / ScorePro 技术支持 · Support</h1>
+      <p class="meta">
+        Google Play Android 版 · 包名 / Package: <code>com.lv.scorepro.play</code> · 更新日期 / Updated: <strong>2026-12-29</strong>
+      </p>
+      <nav class="jump" aria-label="Language navigation">
+        <a href="#zh">简体中文</a>
+        <a href="#en">English</a>
+        <a href="../privacy/">隐私政策 / Privacy</a>
+      </nav>
+    </header>
+
+    <section id="zh" class="card" lang="zh-CN">
+      <h2>简体中文常见问题与支持</h2>
+
+      <h3>1. 10 天免费试用与一次性买断</h3>
+      <p>新安装首次启动可免费试用全部 Pro 功能 10 天。试用到期后将自动切换为免费基础版（曲库最多打开 6 首，暂不支持歌单，已有曲谱与批注绝不会被删除）。如需永久解锁全部 Pro 功能，可通过 Google Play 一次性买断（<code>com.lv.scorepro.play.pro</code>），无需订阅、不会自动续费。</p>
+
+      <h3>2. 换机或重装后如何恢复购买？</h3>
+      <p>请确认当前设备已登录购买时使用的同一 Google 账号，打开应用进入「升级 Pro / 恢复购买」，点击「恢复购买」即可同步永久授权。授权激活后，演出现场即使断网也可正常离线使用 Pro。</p>
+
+      <h3>3. 外部目录导入（SAF）与原谱保护</h3>
+      <p>本应用在 Android 11 及以上仅通过系统文件选择器（SAF）访问你主动授权的文件或文件夹，不申请「所有文件访问权限」。外部目录中的原始 PDF 或图片文件保持只读，不会擅自移动或删除。</p>
+
+      <h3>4. 「小黑屋」局域网连不上怎么排查？</h3>
+      <ul>
+        <li>确认所有设备连接到同一个 Wi-Fi 或同一局域网，且路由器未开启「AP 隔离 / 客户端隔离」。</li>
+        <li>在系统权限中允许「附近设备 / 位置信息」（仅用于 Wi-Fi Direct 发现，不采集地理位置）。</li>
+        <li>如果自动发现失败，可在房间界面使用「手动输入地址」并填写房主标题栏显示的 IP 地址与密码。</li>
+      </ul>
+
+      <h3>5. 转头翻页与离线语音搜索权限</h3>
+      <p>转头翻页仅在你主动开启时调用前摄并在设备端内存中实时处理（MediaPipe），不拍照、不录像、不上传。语音搜索仅在你点击话筒时启动本地离线模型（Vosk）识别曲名，不录制保存音频。</p>
+
+      <h3>6. 联系开发者</h3>
+      <div class="callout">
+        公开支持邮箱：<a href="mailto:15262144409@163.com">15262144409@163.com</a>
+      </div>
+      <p>反馈问题时建议附上：设备型号、Android 版本、应用版本号（如 <code>1.0.4</code>）及复现步骤。</p>
+    </section>
+
+    <section id="en" class="card" lang="en">
+      <h2>English FAQ &amp; Support</h2>
+
+      <h3>1. 10-Day Free Trial &amp; One-Time Purchase</h3>
+      <p>Every new installation includes a 10-day free trial of all Pro features. When the trial ends, the App switches to the free Basic mode (up to 6 scores, no setlists; your saved scores and annotations are never deleted). You can unlock Pro permanently anytime via a one-time Google Play purchase (<code>com.lv.scorepro.play.pro</code>) with no subscription or auto-renewal.</p>
+
+      <h3>2. Restoring Purchases on a New Device</h3>
+      <p>Sign in with the same Google account used for the original purchase, open <strong>Upgrade to Pro / Restore</strong> in the App, and tap <strong>Restore Purchases</strong>. Once unlocked, Pro remains available offline on stage.</p>
+
+      <h3>3. Folder &amp; File Import (SAF)</h3>
+      <p>On Android 11+, the App uses Android&rsquo;s Storage Access Framework (SAF) to access only files and folders you explicitly choose and does not request All Files Access. Original external files remain read-only.</p>
+
+      <h3>4. Band Sync (Local LAN) Troubleshooting</h3>
+      <ul>
+        <li>Verify all devices share the same Wi-Fi network and that router client/AP isolation is disabled.</li>
+        <li>Grant Nearby Devices / Location permission when prompted (used solely for Wi-Fi Direct discovery; no GPS location is collected).</li>
+        <li>If auto-discovery fails, enter the host&rsquo;s IP address and room password manually.</li>
+      </ul>
+
+      <h3>5. Head-Turn Page Turning &amp; Voice Search</h3>
+      <p>Head-turn page turning runs locally in memory via MediaPipe only while enabled and never saves or uploads camera frames. Voice search uses the bundled offline Vosk model when you tap the microphone button and never records or uploads audio.</p>
+
+      <h3>6. Contact Support</h3>
+      <div class="callout">
+        Public Support Email: <a href="mailto:15262144409@163.com">15262144409@163.com</a>
+      </div>
+      <p>When reporting an issue, please include your device model, Android version, App version (e.g. <code>1.0.4</code>), and steps to reproduce.</p>
+    </section>
+
+    <footer>
+      谱加Pro / ScorePro (Android · <code>com.lv.scorepro.play</code>) · <a href="../">返回首页 / Home</a> · <a href="../privacy/">隐私政策 / Privacy</a>
+    </footer>
+  </div>
+</body>
+</html>
